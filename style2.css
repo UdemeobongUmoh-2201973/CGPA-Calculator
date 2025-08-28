@@ -1,0 +1,98 @@
+* {
+  --color-variant-1: #1d56c2;
+  --color-variant-2: #ecddff;
+  --color-variant-3: #f3ecde;
+  --color-variant-4: #191a21;
+}
+
+body {
+  background-color: var(--color-variant-2);
+  font-family:'Lucida Sans',sans-serif;
+  padding: 1.5rem;
+}
+
+h1 {
+  font-size: 3em;
+  color: var(--color-variant-4);
+}
+
+button {
+  font-size: 1.5em;
+
+  border-style: none;
+  border-radius: 5px;
+
+  background-color: var(--color-variant-1);
+  color: var(--color-variant-2);
+
+  padding: .5em .5em;
+  margin: 1em;
+
+  cursor: pointer;
+}
+
+label {
+  margin-right: 5rem;
+}
+
+input {
+  width: 80px;
+  height: 30px;
+
+  border-style: solid;
+  border-radius: 5px;
+
+  padding: 0.5rem;
+  margin-right: 5rem;
+}
+
+select {
+  width: 60px;
+  height: 30px;
+
+  border-style: solid;
+  border-radius: 5px;
+}
+
+table {
+  border-style: none;
+  margin: 1.2rem;
+  padding: 0;
+  border: none;
+}
+
+table:first-child {
+  background-color: var(--color-variant-1);
+  border-radius: 2em;
+}
+
+.container {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.inputs {
+  display: flex;
+  flex-direction: row;
+}
+
+.course_code {
+  display: flex;
+  flex-direction: column;
+}
+
+.credit_unit {
+  display: flex;
+  flex-direction: column;
+}
+
+.grade {
+  display: flex;
+  flex-direction: column;
+}
+
+.remove {
+  width:fit-content;
+}

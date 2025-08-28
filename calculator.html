@@ -1,0 +1,59 @@
+
+<!DOCTYPE html lang="en">
+<head>
+    <title>C.G.P.A. Calculator</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+    
+    <body>
+      <div class="container">
+        <h1 class="title">CGPA Calculator</h1>
+
+        <div class="box">
+            <div class="inputs">
+                <div class="course_code">
+                    <label>Course Code</label>
+                    <input type="text" maxlength="10" id="course_code">
+                </div>
+                <div class="credit_unit">
+                    <label>Credit Unit</label>
+                    <input type="number" min="0" max="9" step="1" id="credit_unit">
+                </div>
+                <div class="grade">
+                    <label>Grade</label>
+                    <select id="grade">
+                        <option value=""></option>
+                        <option value="A">A</option>
+                        <option value="B">B</option>
+                        <option value="C">C</option>
+                        <option value="D">D</option>
+                        <option value="F">F</option>
+                    </select>
+                </div>
+            </div>
+            <button id="add_course" class="functions">Add Course</button>
+        </div>
+
+        <table id="course_table">
+            <tr class="table_heading">
+                    <th>Course Code</th>
+                    <th>Credit Unit</th>
+                    <th>Grade</th>
+                    <th>Action</th>
+            </tr>
+        </table>
+
+        <div class="box">
+        <button id="calculate" class="functions">Calculate GPA</button>
+        </div>
+
+        <h1 id="cgpa">CGPA: -</h1>
+
+        </div>
+    
+    <script src="script2.js"></script>
+    </body>
+
+</html>
